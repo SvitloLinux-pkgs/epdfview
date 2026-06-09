@@ -1,0 +1,13 @@
+Cloned from https://github.com/Flow-It/epdfview_old.git
+
+Despite the _old, this is the gtk3 fork.
+
+HEAD is at
+
+commit 6f907bdca84c55eb28906516ab589a0e532fae5b (HEAD -> modernize, origin/modernize, origin/HEAD)
+Author: ncmprhnsb1 <ncmprhnsb1@rjc700@gmail.com>
+Date:   Fri Aug 14 13:45:00 2020 +1000
+
+    data/meson.build: no need to 'join' path for scalable icon
+
+
